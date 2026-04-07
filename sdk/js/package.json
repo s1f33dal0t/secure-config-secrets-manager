@@ -1,0 +1,11 @@
+{
+  "name": "securecfg-sdk",
+  "version": "0.1.0",
+  "description": "JS SDK for Secure Config encrypted env envelopes",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "test": "node test-sdk.js"
+  },
+  "license": "MIT"
+}
